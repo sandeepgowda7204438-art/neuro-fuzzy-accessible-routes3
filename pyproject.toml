@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuro-fuzzy-accessible-routes"
+version = "1.0.0"
+description = "Live wheelchair-accessible campus routing with neural networks, fuzzy logic, and a genetic algorithm"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dashboard = ["fastapi>=0.110,<1.0", "uvicorn[standard]>=0.27,<1.0"]
+
+[project.scripts]
+accessroute = "accessroute.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.package-data]
+accessroute = ["templates/*.html"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
