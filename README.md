@@ -19,11 +19,12 @@ Python 3.10 or newer is required. The routing and simulation core uses only the 
 
 ```powershell
 cd soft_computing_accessible_routes
+python -m pip install -e .
 python -m accessroute --once
 python -m accessroute
 ```
 
-The first command prints one recommendation. The second streams new recommendations every three seconds; press `Ctrl+C` to stop.
+The install command makes the package available. The next command prints one recommendation. The last command streams new recommendations every three seconds; press `Ctrl+C` to stop.
 
 For the browser dashboard and REST API:
 
