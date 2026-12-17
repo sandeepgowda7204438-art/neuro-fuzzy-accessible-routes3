@@ -112,3 +112,11 @@ The repository does not claim measured accuracy: all current training labels and
 - This prototype is decision support only and must not replace accessibility audits, emergency planning, or user judgment.
 
 See [the course project report](docs/PROJECT_REPORT.md) for the problem statement, methodology, algorithms, evaluation plan, and conclusion.
+
+
+## Output screenshots
+
+- [Dashboard synthetic preview](docs/screenshots/dashboard-preview.svg)
+- [Verified one-shot CLI output](docs/screenshots/cli-output.svg)
+
+The dashboard image shows a static synthetic state. Live refresh requires the optional FastAPI dependencies and a running Uvicorn service. The CLI output was recorded from a one-shot run using the default seed.
